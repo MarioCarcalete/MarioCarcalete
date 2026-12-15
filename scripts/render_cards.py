@@ -16,6 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from tarjetas.base import ROOT  # noqa: E402
 from tarjetas.cabecera import cabecera  # noqa: E402
 from tarjetas.datos import cargar  # noqa: E402
+from tarjetas.gustos import gustos  # noqa: E402
 from tarjetas.numeros import actividad, estadisticas, lenguajes  # noqa: E402
 from tarjetas.resto import enlace, pie, proyecto, stack  # noqa: E402
 from tarjetas.sobre_mi import sobre_mi  # noqa: E402
@@ -36,6 +37,7 @@ def main():
         "lenguajes": lambda t: lenguajes(cfg, t, data),
         "actividad": lambda t: actividad(cfg, t, data),
         "stack": lambda t: stack(cfg, t, data),
+        "gustos": lambda t: gustos(cfg, t, data),
         "pie": lambda t: pie(cfg, t, data),
     }
     for i, p in enumerate(cfg["proyectos"]):

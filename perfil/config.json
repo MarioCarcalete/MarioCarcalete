@@ -299,5 +299,57 @@
       "icono": "github",
       "color": "kotlin"
     }
+  ],
+  "gustos": [
+    {
+      "titulo": "Artes marciales",
+      "texto": [
+        "Disciplina dentro",
+        "y fuera del tatami"
+      ],
+      "estado": "entrenando",
+      "icono": "cinturon",
+      "color": "red"
+    },
+    {
+      "titulo": "Negocios",
+      "texto": [
+        "Quiero crear mi",
+        "propia empresa"
+      ],
+      "estado": "objetivo",
+      "icono": "maletin",
+      "color": "yellow"
+    },
+    {
+      "titulo": "Ecommerce",
+      "texto": [
+        "Tiendas online:",
+        "pruebo y aprendo"
+      ],
+      "estado": "sigo en ello",
+      "icono": "carro",
+      "color": "kotlin"
+    },
+    {
+      "titulo": "Reventa",
+      "texto": [
+        "Comprar, mejorar",
+        "y vender"
+      ],
+      "estado": "sigo en ello",
+      "icono": "ciclo",
+      "color": "java"
+    },
+    {
+      "titulo": "Contenido con IA",
+      "texto": [
+        "Creo contenido",
+        "con herramientas de IA"
+      ],
+      "estado": "sigo en ello",
+      "icono": "video",
+      "color": "ai"
+    }
   ]
 }

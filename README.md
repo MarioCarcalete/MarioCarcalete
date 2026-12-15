@@ -22,6 +22,10 @@
 </p>
 
 <p align="center">
+  <img src="./cards/perfil/gustos-oscuro.svg" width="100%" alt="Fuera del código: artes marciales, negocios (quiero crear mi propia empresa), ecommerce, reventa y contenido con IA, en los que sigo.">
+</p>
+
+<p align="center">
   <a href="https://github.com/MarioCarcalete/Programacion_Movil_Multiplataforma/tree/main/LightsOut"><img src="./cards/perfil/proyecto-1-oscuro.svg" width="49%" alt="LightsOut: Juego de lógica para Android: tableros de 3x3 a 5x5, cronómetro, movimientos y partidas siempre resolubles."></a>
   <a href="https://github.com/MarioCarcalete/Ampliacion-EntornosIDE-Testing"><img src="./cards/perfil/proyecto-2-oscuro.svg" width="49%" alt="TelemetrySystem: Código heredado refactorizado con SOLID y cubierto con tests y mocks que corren en GitHub Actions."></a>
   <a href="https://github.com/MarioCarcalete/Ejercicios-Java-PP/tree/main/Acceso-Datos/Examen_AccesoDatos"><img src="./cards/perfil/proyecto-3-oscuro.svg" width="49%" alt="Acceso a datos: El mismo modelo en TXT, binario, XML, JSON y MySQL, con 18 migraciones entre formatos."></a>
