@@ -97,8 +97,8 @@ def actividad(cfg: dict, theme: str, data: dict) -> str:
     sums = [sum(n for _, n in w) for w in weeks]
     mr = data["mejor_rango"]
     label = (f"Mi actividad del último año en GitHub, semana a semana: {data['contribuciones']} contribuciones, "
-             f"{data['activos']} días activos, racha actual de {data['actual']} días y mejor racha de "
-             f"{data['mejor']} días" + (f" ({fecha(mr[0])} – {fecha(mr[1])})" if mr else "") + ".")
+             f"{data['activos']} días activos, racha actual de {data['actual']} día(s) y mejor racha de "
+             f"{data['mejor']} día(s)" + (f" ({fecha(mr[0])} – {fecha(mr[1])})" if mr else "") + ".")
     if data["muestra"]:
         label += " (Datos de ejemplo.)"
     k = Card(W, H, theme, label)
@@ -136,8 +136,11 @@ def actividad(cfg: dict, theme: str, data: dict) -> str:
     # side panel with the numbers
     px = 916
     k.add(f'<line x1="{px-20}" y1="80" x2="{px-20}" y2="{base+24}" stroke="{c["stroke"]}"/>')
-    stats = [("racha actual", f"{data['actual']} días", c["green"]),
-             ("mejor racha", f"{data['mejor']} días", c["kotlin"]),
+    def dias(n):
+        return f"{n} día" if n == 1 else f"{n} días"
+
+    stats = [("racha actual", dias(data["actual"]), c["green"]),
+             ("mejor racha", dias(data["mejor"]), c["kotlin"]),
              ("días activos", f"{data['activos']} / {len(days)}", c["ai"]),
              ("total", num(data["contribuciones"]), c["server"])]
     for i, (t, v, col) in enumerate(stats):
