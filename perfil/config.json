@@ -107,8 +107,12 @@
           null
         ],
         [
-          "HTML y CSS",
+          "HTML",
           "html5"
+        ],
+        [
+          "CSS",
+          "css"
         ]
       ]
     },
@@ -139,8 +143,12 @@
       "color": "server",
       "items": [
         [
-          "Git y GitHub",
+          "Git",
           "git"
+        ],
+        [
+          "GitHub",
+          "github"
         ],
         [
           "Android Studio",
@@ -151,22 +159,34 @@
           "intellijidea"
         ],
         [
-          "JUnit 5 · Mockito",
+          "JUnit 5·Mockito",
           "junit5"
         ],
         [
-          "Bash · zsh",
-          "gnubash"
+          "WordPress",
+          "wordpress"
         ]
       ]
     },
     {
-      "grupo": "Servidor e IA",
-      "color": "ai",
+      "grupo": "Sistemas",
+      "color": "green",
       "items": [
+        [
+          "macOS",
+          "apple"
+        ],
         [
           "Ubuntu Server",
           "ubuntu"
+        ],
+        [
+          "Linux",
+          "linux"
+        ],
+        [
+          "Bash · zsh",
+          "gnubash"
         ],
         [
           "Docker",
@@ -175,7 +195,13 @@
         [
           "Portainer",
           "portainer"
-        ],
+        ]
+      ]
+    },
+    {
+      "grupo": "IA y flujos",
+      "color": "ai",
+      "items": [
         [
           "n8n",
           "n8n"
@@ -187,6 +213,14 @@
         [
           "Mistral AI",
           "mistralai"
+        ],
+        [
+          "OCR con IA",
+          "@doc"
+        ],
+        [
+          "APIs REST",
+          "@api"
         ]
       ]
     }

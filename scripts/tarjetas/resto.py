@@ -8,9 +8,15 @@ from .base import CW, Card, anim, fecha, logo
 
 def _tool_icon(k: Card, slug, x, y, col):
     """A Simple Icons logo, or a small database glyph when there is none."""
+    st = f'fill="none" stroke="{col}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"'
+    if slug == "@doc":  # a scanned page
+        return (f'<path d="M{x+3} {y}h8l5 5v13h-13z M{x+11} {y}v5h5" {st}/>'
+                f'<path d="M{x+6} {y+10}h7M{x+6} {y+14}h5" {st}/>')
+    if slug == "@api":  # curly braces
+        return (f'<path d="M{x+6} {y+1}c-2 0-3 1-3 3v3c0 1.5-1 2-2 2c1 0 2 .5 2 2v3c0 2 1 3 3 3'
+                f'M{x+12} {y+1}c2 0 3 1 3 3v3c0 1.5 1 2 2 2c-1 0-2 .5-2 2v3c0 2-1 3-3 3" {st}/>')
     if slug:
         return logo(slug, x, y, 18, col)
-    st = f'fill="none" stroke="{col}" stroke-width="1.8"'
     return (f'<ellipse cx="{x+9}" cy="{y+4}" rx="7" ry="3" {st}/>'
             f'<path d="M{x+2} {y+4}v10c0 1.7 3.1 3 7 3s7-1.3 7-3v-10M{x+2} {y+9}c0 1.7 3.1 3 7 3s7-1.3 7-3" {st}/>')
 
@@ -29,7 +35,7 @@ def stack(cfg: dict, theme: str, data: dict | None = None) -> str:
              ".wd{animation:wd 12s cubic-bezier(.4,0,.2,1) infinite both}"]
     k.frame("stack · nodos instalados")
     n = len(groups)
-    gap = 40
+    gap = 24
     gw = (W - 56 - gap * (n - 1)) / n
     gh = H - top - 26
     for gi, g in enumerate(groups):
@@ -54,7 +60,7 @@ def stack(cfg: dict, theme: str, data: dict | None = None) -> str:
             k.add(f'<g{anim("a", d1)}>'
                   f'<rect x="{x+14:.1f}" y="{y}" width="30" height="30" rx="8" fill="{col}" fill-opacity=".12"/>'
                   + _tool_icon(k, slug, x + 20, y + 6, col)
-                  + k.text(x + 56, y + 20.5, name, 15) + "</g>")
+                  + k.text(x + 54, y + 20.5, name, 14) + "</g>")
     return k.svg()
 
 
