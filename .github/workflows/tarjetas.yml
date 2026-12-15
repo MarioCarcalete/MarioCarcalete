@@ -1,0 +1,48 @@
+name: Tarjetas del perfil
+
+on:
+  schedule:
+    - cron: "30 5 * * *"   # cada día, 6:30 en Madrid (invierno)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "perfil/config.json"
+      - "scripts/**"
+      - ".github/workflows/tarjetas.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  tarjetas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install fonttools==4.55.3 brotli==1.1.0
+
+      - name: Descargar mis números de GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_github.py
+
+      - name: Dibujar las tarjetas
+        run: python scripts/render_cards.py
+
+      - name: Guardar si algo cambió
+        run: |
+          git add cards/perfil
+          if git diff --cached --quiet; then
+            echo "Nada nuevo."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Actualiza las tarjetas del perfil"
+            git push
+          fi
