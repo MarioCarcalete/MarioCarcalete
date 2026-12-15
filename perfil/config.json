@@ -1,0 +1,355 @@
+{
+  "usuario": "MarioCarcalete",
+  "nombre": [
+    "Mario Cristian",
+    "Carcalete"
+  ],
+  "rol": "2º DAM · Madrid · Automatización con IA",
+  "busco": "Busco prácticas FCT",
+  "idiomas": "ES · RO nativo · EN B2",
+  "servidor": {
+    "nombre": "casa-01",
+    "sistema": "Ubuntu Server",
+    "extra": "Docker · n8n"
+  },
+  "nodos": [
+    {
+      "titulo": "Android",
+      "sub": "Kotlin · Android Studio",
+      "color": "kotlin",
+      "icono": "kotlin"
+    },
+    {
+      "titulo": "Backend",
+      "sub": "Java · SQL · JDBC",
+      "color": "java",
+      "icono": "openjdk"
+    },
+    {
+      "titulo": "IA y automatización",
+      "sub": "n8n · OCR · APIs",
+      "color": "ai",
+      "icono": "n8n"
+    },
+    {
+      "titulo": "Servidor casero",
+      "sub": "Ubuntu · Docker",
+      "color": "server",
+      "icono": "docker"
+    }
+  ],
+  "sobre_mi": [
+    {
+      "nombre": "estudios",
+      "imagen": "dam:2025-27",
+      "texto": "2º de DAM en el IES Francisco de Goya, Madrid",
+      "color": "kotlin"
+    },
+    {
+      "nombre": "fct-ongawa",
+      "imagen": "n8n+ia-ocr",
+      "texto": "Automatizo facturas y justificantes con n8n e IA",
+      "color": "ai"
+    },
+    {
+      "nombre": "clases",
+      "imagen": "profe:2024",
+      "texto": "Doy clases particulares desde 2024",
+      "color": "java"
+    },
+    {
+      "nombre": "aprendiendo",
+      "imagen": "python:latest",
+      "texto": "Python a fondo y scripting con Bash y zsh",
+      "color": "yellow"
+    },
+    {
+      "nombre": "idiomas",
+      "imagen": "es·ro·en",
+      "texto": "Español y rumano nativos, inglés B2",
+      "color": "pink"
+    },
+    {
+      "nombre": "objetivo",
+      "imagen": "fct:2026",
+      "texto": "Busco prácticas FCT en desarrollo de software",
+      "color": "green"
+    }
+  ],
+  "lenguajes_ignorar": {
+    "Ejercicios-Java-PP": [
+      "HTML"
+    ]
+  },
+  "stack": [
+    {
+      "grupo": "Lenguajes",
+      "color": "kotlin",
+      "items": [
+        [
+          "Kotlin",
+          "kotlin"
+        ],
+        [
+          "Java",
+          "openjdk"
+        ],
+        [
+          "Python",
+          "python"
+        ],
+        [
+          "JavaScript",
+          "javascript"
+        ],
+        [
+          "SQL",
+          null
+        ],
+        [
+          "HTML",
+          "html5"
+        ],
+        [
+          "CSS",
+          "css"
+        ]
+      ]
+    },
+    {
+      "grupo": "Bases de datos",
+      "color": "java",
+      "items": [
+        [
+          "MySQL",
+          "mysql"
+        ],
+        [
+          "PostgreSQL",
+          "postgresql"
+        ],
+        [
+          "SQLite",
+          "sqlite"
+        ],
+        [
+          "MongoDB",
+          "mongodb"
+        ]
+      ]
+    },
+    {
+      "grupo": "Herramientas",
+      "color": "server",
+      "items": [
+        [
+          "Git",
+          "git"
+        ],
+        [
+          "GitHub",
+          "github"
+        ],
+        [
+          "Android Studio",
+          "androidstudio"
+        ],
+        [
+          "IntelliJ IDEA",
+          "intellijidea"
+        ],
+        [
+          "JUnit 5·Mockito",
+          "junit5"
+        ],
+        [
+          "WordPress",
+          "wordpress"
+        ]
+      ]
+    },
+    {
+      "grupo": "Sistemas",
+      "color": "green",
+      "items": [
+        [
+          "macOS",
+          "apple"
+        ],
+        [
+          "Ubuntu Server",
+          "ubuntu"
+        ],
+        [
+          "Linux",
+          "linux"
+        ],
+        [
+          "Bash · zsh",
+          "gnubash"
+        ],
+        [
+          "Docker",
+          "docker"
+        ],
+        [
+          "Portainer",
+          "portainer"
+        ]
+      ]
+    },
+    {
+      "grupo": "IA y flujos",
+      "color": "ai",
+      "items": [
+        [
+          "n8n",
+          "n8n"
+        ],
+        [
+          "Claude",
+          "claude"
+        ],
+        [
+          "Mistral AI",
+          "mistralai"
+        ],
+        [
+          "OCR con IA",
+          "@doc"
+        ],
+        [
+          "APIs REST",
+          "@api"
+        ]
+      ]
+    }
+  ],
+  "proyectos": [
+    {
+      "nombre": "LightsOut",
+      "url": "https://github.com/MarioCarcalete/Programacion_Movil_Multiplataforma/tree/main/LightsOut",
+      "texto": "Juego de lógica para Android: tableros de 3x3 a 5x5, cronómetro, movimientos y partidas siempre resolubles.",
+      "icono": "kotlin",
+      "color": "kotlin",
+      "tags": [
+        "Kotlin",
+        "Android"
+      ]
+    },
+    {
+      "nombre": "TelemetrySystem",
+      "url": "https://github.com/MarioCarcalete/Ampliacion-EntornosIDE-Testing",
+      "texto": "Código heredado refactorizado con SOLID y cubierto con tests y mocks que corren en GitHub Actions.",
+      "icono": "junit5",
+      "color": "green",
+      "tags": [
+        "Java",
+        "JUnit 5",
+        "Mockito"
+      ]
+    },
+    {
+      "nombre": "Acceso a datos",
+      "url": "https://github.com/MarioCarcalete/Ejercicios-Java-PP/tree/main/Acceso-Datos/Examen_AccesoDatos",
+      "texto": "El mismo modelo en TXT, binario, XML, JSON y MySQL, con 18 migraciones entre formatos.",
+      "icono": "mysql",
+      "color": "java",
+      "tags": [
+        "Java",
+        "JDBC",
+        "Gson",
+        "Docker"
+      ]
+    },
+    {
+      "nombre": "Procesos e hilos",
+      "url": "https://github.com/MarioCarcalete/PSP_Dam",
+      "texto": "Programas multiproceso con ProcessBuilder y concurrencia con hilos sincronizados.",
+      "icono": "openjdk",
+      "color": "server",
+      "tags": [
+        "Java",
+        "Concurrencia"
+      ]
+    }
+  ],
+  "enlaces": [
+    {
+      "id": "linkedin",
+      "titulo": "LinkedIn",
+      "sub": "Mario Carcalete",
+      "url": "https://www.linkedin.com/in/mario-cristian-carcalete-b86a1b3aa",
+      "icono": null,
+      "color": "server"
+    },
+    {
+      "id": "email",
+      "titulo": "Email",
+      "sub": "mccbisness@gmail.com",
+      "url": "mailto:mccbisness@gmail.com",
+      "icono": "gmail",
+      "color": "pink"
+    },
+    {
+      "id": "repos",
+      "titulo": "Mis repos",
+      "sub": "github.com/MarioCarcalete",
+      "url": "https://github.com/MarioCarcalete?tab=repositories",
+      "icono": "github",
+      "color": "kotlin"
+    }
+  ],
+  "gustos": [
+    {
+      "titulo": "Artes marciales",
+      "texto": [
+        "Disciplina dentro",
+        "y fuera del tatami"
+      ],
+      "estado": "entrenando",
+      "icono": "cinturon",
+      "color": "red"
+    },
+    {
+      "titulo": "Negocios",
+      "texto": [
+        "Quiero crear mi",
+        "propia empresa"
+      ],
+      "estado": "objetivo",
+      "icono": "maletin",
+      "color": "yellow"
+    },
+    {
+      "titulo": "Ecommerce",
+      "texto": [
+        "Tiendas online:",
+        "pruebo y aprendo"
+      ],
+      "estado": "sigo en ello",
+      "icono": "carro",
+      "color": "kotlin"
+    },
+    {
+      "titulo": "Reventa",
+      "texto": [
+        "Comprar, mejorar",
+        "y vender"
+      ],
+      "estado": "sigo en ello",
+      "icono": "ciclo",
+      "color": "java"
+    },
+    {
+      "titulo": "Contenido con IA",
+      "texto": [
+        "Creo contenido",
+        "con herramientas de IA"
+      ],
+      "estado": "sigo en ello",
+      "icono": "video",
+      "color": "ai"
+    }
+  ]
+}
