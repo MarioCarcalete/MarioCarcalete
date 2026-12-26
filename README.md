@@ -28,7 +28,7 @@
 <p align="center">
   <a href="https://github.com/MarioCarcalete/Programacion_Movil_Multiplataforma/tree/main/LightsOut"><img src="./cards/perfil/proyecto-1-oscuro.svg" width="49%" alt="LightsOut: Juego de lógica para Android: tableros de 3x3 a 5x5, cronómetro, movimientos y partidas siempre resolubles."></a>
   <a href="https://github.com/MarioCarcalete/Ampliacion-EntornosIDE-Testing"><img src="./cards/perfil/proyecto-2-oscuro.svg" width="49%" alt="TelemetrySystem: Código heredado refactorizado con SOLID y cubierto con tests y mocks que corren en GitHub Actions."></a>
-  <a href="https://github.com/MarioCarcalete/Ejercicios-Java-PP/tree/main/Acceso-Datos/Examen_AccesoDatos"><img src="./cards/perfil/proyecto-3-oscuro.svg" width="49%" alt="Acceso a datos: El mismo modelo en TXT, binario, XML, JSON y MySQL, con 18 migraciones entre formatos."></a>
+  <a href="https://github.com/MarioCarcalete/Ejercicios-Java-PP/tree/main/Acceso-Datos"><img src="./cards/perfil/proyecto-3-oscuro.svg" width="49%" alt="Acceso a datos: Ficheros TXT, binarios, XML y JSON, bases de datos con JDBC y pool de conexiones, e Hibernate/JPA."></a>
   <a href="https://github.com/MarioCarcalete/PSP_Dam"><img src="./cards/perfil/proyecto-4-oscuro.svg" width="49%" alt="Procesos e hilos: Programas multiproceso con ProcessBuilder y concurrencia con hilos sincronizados."></a>
 </p>
 

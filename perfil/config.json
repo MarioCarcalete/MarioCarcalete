@@ -251,15 +251,15 @@
     },
     {
       "nombre": "Acceso a datos",
-      "url": "https://github.com/MarioCarcalete/Ejercicios-Java-PP/tree/main/Acceso-Datos/Examen_AccesoDatos",
-      "texto": "El mismo modelo en TXT, binario, XML, JSON y MySQL, con 18 migraciones entre formatos.",
+      "url": "https://github.com/MarioCarcalete/Ejercicios-Java-PP/tree/main/Acceso-Datos",
+      "texto": "Ficheros TXT, binarios, XML y JSON, bases de datos con JDBC y pool de conexiones, e Hibernate/JPA.",
       "icono": "mysql",
       "color": "java",
       "tags": [
         "Java",
         "JDBC",
-        "Gson",
-        "Docker"
+        "MySQL",
+        "JPA"
       ]
     },
     {
